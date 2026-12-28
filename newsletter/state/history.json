@@ -3,8 +3,8 @@
   "coverage": {
     "from": "2026-12-16",
     "through": "2026-12-28",
-    "basis": "Known conversation drafts and reported trial topic; actual publication and completeness not independently verified.",
-    "confirmed_complete": false
+    "basis": "Known conversation drafts plus two published article URLs supplied by user in response to request for missing history; completeness accepted on that basis, not independently verified on LinkedIn.",
+    "confirmed_complete": true
   },
   "entries": [
     {
@@ -79,6 +79,26 @@
       "source_urls": [],
       "body_sha256": null,
       "published_url": null
+    },
+    {
+      "date": null,
+      "title": "Europe's Cyber Resilience Act and industrial opportunity",
+      "topic_key": "eu cyber resilience act industrial cybersecurity",
+      "status": "published_user_confirmed",
+      "source_urls": [],
+      "body_sha256": null,
+      "published_url": "https://www.linkedin.com/pulse/europes-cyber-resilience-act-new-opportunity-industrial-zijian-ding-e5eqe/",
+      "note": "Publication URL supplied by user; page contents and exact date not independently accessible."
+    },
+    {
+      "date": null,
+      "title": "Will your AI software install on the server you just bought?",
+      "topic_key": "linux arm ai inference package compatibility",
+      "status": "published_user_confirmed",
+      "source_urls": [],
+      "body_sha256": null,
+      "published_url": "https://www.linkedin.com/pulse/your-ai-software-install-server-you-just-bought-zijian-ding-ijoqe/",
+      "note": "Publication URL supplied by user; page contents and exact date not independently accessible."
     }
   ]
 }
