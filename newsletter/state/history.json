@@ -99,6 +99,21 @@
       "body_sha256": null,
       "published_url": "https://www.linkedin.com/pulse/your-ai-software-install-server-you-just-bought-zijian-ding-ijoqe/",
       "note": "Publication URL supplied by user; page contents and exact date not independently accessible."
+    },
+    {
+      "date": "2026-12-28",
+      "title": "AI Chip Export Controls: Reshaping the Global Semiconductor Supply Chain",
+      "topic_key": "us advanced ai chip export controls match act semiconductor equipment supply chain december 2026",
+      "source_urls": [
+        "https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/",
+        "https://apnews.com/article/46ae492ad0c609810f270a41f8b913cd",
+        "https://www.government.nl/documents/2026/12/21/statement-by-the-netherlands-on-the-passage-of-the-match-act",
+        "https://www.investor.asml.com/news-releases/news-release-details/asml-reports-eu11.7-billion-total-net-sales-and-eu5.0-billion-net-income-q3-2026"
+      ],
+      "body_sha256": "9534cd1b7c50cde258d435def763c2def4e16c5068058cb179b784240ad630af",
+      "timestamp": "2026-12-28T16:15:37.875324+01:00",
+      "status": "pending_review",
+      "published_url": null
     }
   ]
 }
