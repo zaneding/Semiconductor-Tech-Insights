@@ -1,0 +1,38 @@
+{
+  "date": "YYYY-MM-DD",
+  "title": "Original headline",
+  "topic_key": "normalized distinct topic",
+  "body_markdown": "Original English article body, 400–650 words",
+  "hashtags": [
+    "#Semiconductors",
+    "#IndustrialAutomation",
+    "#EdgeAI",
+    "#MCU",
+    "#MPU"
+  ],
+  "sources": [
+    {
+      "publisher": "Publisher",
+      "title": "Original source title",
+      "published_date": "YYYY-MM-DD",
+      "url": "https://example.com/source",
+      "evidence": [
+        {
+          "claim": "Specific supported claim",
+          "value": null,
+          "unit": null,
+          "period": null,
+          "scope": null,
+          "classification": "fact"
+        }
+      ]
+    }
+  ],
+  "images": {
+    "cover": "cover-news.png",
+    "infographic": "infographic.png"
+  },
+  "review_required": true,
+  "auto_publish": false,
+  "published_url": null
+}

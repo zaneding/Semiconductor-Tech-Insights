@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "coverage": {
+    "from": "2026-12-16",
+    "through": "2026-12-28",
+    "basis": "Known conversation drafts and reported trial topic; actual publication and completeness not independently verified.",
+    "confirmed_complete": false
+  },
+  "entries": [
+    {
+      "date": "2026-12-16",
+      "title": "SECO edge and physical AI revenue outlook",
+      "topic_key": "seco edge physical ai revenue design wins",
+      "status": "prior_social_draft",
+      "source_urls": [
+        "https://www.seco.com/en-us/news/seco-fy-2027-revenue-guidance-of-300-million"
+      ],
+      "body_sha256": null,
+      "published_url": null
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Dutch AI investment and semiconductor exports",
+      "topic_key": "netherlands ai growth semiconductor equipment",
+      "status": "prior_social_draft",
+      "source_urls": [
+        "https://www.dnb.nl/en/general-news/press-release-2026/the-economy-grows-faster-than-expected-inflation-remains-persistently-high/"
+      ],
+      "body_sha256": null,
+      "published_url": null
+    },
+    {
+      "date": "2026-12-24",
+      "title": "AI data center cooling market and embedded control",
+      "topic_key": "ai data center liquid cooling samsung lg pumps fans",
+      "status": "prior_social_draft",
+      "source_urls": [],
+      "body_sha256": null,
+      "published_url": null
+    },
+    {
+      "date": "2026-12-25",
+      "title": "Renesas and Atom humanoid robotics semiconductor collaboration",
+      "topic_key": "renesas atom humanoid robot chips",
+      "status": "prior_social_draft",
+      "source_urls": [
+        "https://www.reuters.com/technology/renesas-robotics-startup-atom-agree-develop-humanoid-robot-chips-2026-12-24/"
+      ],
+      "body_sha256": null,
+      "published_url": null
+    },
+    {
+      "date": "2026-12-26",
+      "title": "EU frontier robotics recommendations",
+      "topic_key": "eu frontier robotics physical ai industrial deployment",
+      "status": "prior_social_draft",
+      "source_urls": [
+        "https://digital-strategy.ec.europa.eu/en/news/ai-office-presents-expert-findings-frontier-robotics"
+      ],
+      "body_sha256": null,
+      "published_url": null
+    },
+    {
+      "date": "2026-12-27",
+      "title": "Task-specific industrial robots versus humanoids",
+      "topic_key": "kawasaki industrial robots versus humanoids",
+      "status": "prior_social_draft",
+      "source_urls": [
+        "https://www.ft.com/content/b60effa4-4885-4f2b-856d-54e16a80b160"
+      ],
+      "body_sha256": null,
+      "published_url": null
+    },
+    {
+      "date": "2026-12-27",
+      "title": "Linux Arm AI inference package compatibility",
+      "topic_key": "linux arm ai inference package compatibility",
+      "status": "reported_trial_draft",
+      "source_urls": [],
+      "body_sha256": null,
+      "published_url": null
+    }
+  ]
+}
