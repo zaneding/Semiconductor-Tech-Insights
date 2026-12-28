@@ -28,11 +28,10 @@
       ]
     }
   ],
-  "images": {
-    "cover": "cover-news.png",
-    "infographic": "infographic.png"
-  },
   "review_required": true,
   "auto_publish": false,
-  "published_url": null
+  "published_url": null,
+  "share_caption": "Two to three short English paragraphs (40–80 words total)",
+  "delivery": "inline_chat_only",
+  "images_on_request_only": true
 }
