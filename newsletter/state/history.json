@@ -2,7 +2,7 @@
   "schema_version": 1,
   "coverage": {
     "from": "2026-12-16",
-    "through": "2026-12-28",
+    "through": "2026-12-29",
     "basis": "Known conversation drafts plus two published article URLs supplied by user in response to request for missing history; completeness accepted on that basis, not independently verified on LinkedIn.",
     "confirmed_complete": true
   },
@@ -112,6 +112,22 @@
       ],
       "body_sha256": "9534cd1b7c50cde258d435def763c2def4e16c5068058cb179b784240ad630af",
       "timestamp": "2026-12-28T16:15:37.875324+01:00",
+      "status": "pending_review",
+      "published_url": null
+    },
+    {
+      "date": "2026-12-29",
+      "title": "Chinese Industrial Robots Are Entering Germany: What It Means for the Semiconductor Industry",
+      "topic_key": "chinese industrial robotics market entry germany estun schwaebisch gmuend local engineering semiconductor competition",
+      "source_urls": [
+        "https://www.lemonde.fr/en/economy/article/2026/12/29/in-baden-wurttemberg-chinese-robots-challenge-german-mechanical-engineering_6815107_19.html",
+        "https://ifr.org/news/five-million-robots-now-operate-in-factories-globally/1",
+        "https://ifr.org/downloads/press_docs/EN-2026-SEP-14-IFR_Press_Release_WR-EU-27.pdf",
+        "https://www.vdma.eu/documents/d/group-34568/charts-konjunktur-vdma-jahres-pk-2026#page=8",
+        "https://www.top-magazin-bodensee.de/wirtschaft/estun-robotics-schwaebisch-gmuend-fliegerhalle/"
+      ],
+      "body_sha256": "1c5b319c281f2eb76a9f194df4b55a1b36c59e5c1e82b2be247487901f031ade",
+      "timestamp": "2026-12-29T17:27:45.010Z",
       "status": "pending_review",
       "published_url": null
     }
