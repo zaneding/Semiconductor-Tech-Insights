@@ -1,6 +1,6 @@
 # Newsletter editorial and operational specification
 Target: Semiconductor & Tech Insights — https://www.linkedin.com/newsletters/semiconductor-tech-insights-7542895760393265152/
-REVIEW_REQUIRED=true; AUTO_PUBLISH=false. Schedule: every two calendar days at 08:00 Europe/Berlin, managed by existing ChatGPT automation. No additional GitHub scheduled job is required.
+REVIEW_REQUIRED=true; AUTO_PUBLISH=false. Schedule: every calendar day at 08:00 Europe/Berlin, managed by existing ChatGPT automation. No additional GitHub scheduled job is required.
 ## Scope
 Global technology, especially Europe/DACH, semiconductors, MCU/MPU, AI servers, data centers, Physical AI, robotics, industrial automation, automotive electronics, sensors, power semiconductors, energy storage and strategy. Memory only for material industry-wide impacts.
 ## Evidence and originality
