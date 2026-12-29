@@ -33,5 +33,13 @@
   "published_url": null,
   "share_caption": "Two to three short English paragraphs (40–80 words total)",
   "delivery": "inline_chat_only",
-  "images_on_request_only": true
+  "images_required": true,
+  "images": {
+    "aspect_ratio": "16:9",
+    "language": "en",
+    "cover": "Original editorial news cover: headline and verified factual core",
+    "infographic": "Original technology-industry infographic: trends, conceptual technical architecture and business opportunities",
+    "delivery": "two separate actual images inline",
+    "validation_required": true
+  }
 }
