@@ -130,6 +130,23 @@
       "timestamp": "2026-12-29T17:27:45.010Z",
       "status": "pending_review",
       "published_url": null
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Beyond Silicon: Why Glass Substrates Could Become Critical to AI Chip Packaging",
+      "topic_key": "glass core substrates ai advanced packaging lpkf south korea application center tgv manufacturing qualification",
+      "source_urls": [
+        "https://m.etnews.com/20261228000281",
+        "https://www.intel.com/content/www/us/en/newsroom/news/intel-unveils-industry-leading-glass-substrates.html",
+        "https://eps.ieee.org/wp-content/uploads/2026/07/EPS_Jul2026-web.pdf#page=45",
+        "https://www.global.dnp/en/news/detail/2026/12/03/",
+        "https://www.thelec.net/news/articleView.html?idxno=16764",
+        "https://www.lpkf.com/en/news-press/press-releases-teaser/leading-asian-advanced-semiconductor-packaging-manufacturer-selects-lpkfs-glass-processing-equipment-for-production-ramp-up"
+      ],
+      "body_sha256": "315fddf26352ec03455b0a756afd4c6761a19c6835b1c7a07acefd973c743de5",
+      "timestamp": "2026-12-30T07:10:26.262Z",
+      "status": "pending_review",
+      "published_url": null
     }
   ]
 }
