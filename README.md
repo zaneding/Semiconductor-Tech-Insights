@@ -68,4 +68,4 @@ The script works with Python 3 stdlib alone. When `jsonschema` is installed (as 
 
 ## License & Usage
 
-No open-source license has been attached yet; this repository currently serves as personal editorial specifications and public tracking metadata. Please confirm before reusing or redistributing its contents.
+**All Rights Reserved** — see [LICENSE](LICENSE). This repository is maintained solely for personal archival and workflow management; no permission is granted to copy, modify, or redistribute its contents without prior written permission.
