@@ -1,8 +1,18 @@
 {
+  "purpose": "Internal evidence and validation reference structure only; NOT delivered as a JSON attachment in chat and NOT uploaded as full article content to public GitHub.",
+  "schema_version": 1,
+  "id": "2026-12-30-example-topic",
   "date": "YYYY-MM-DD",
   "title": "Original headline",
-  "topic_key": "normalized distinct topic",
-  "body_markdown": "Original English article body, 400–650 words",
+  "topic_key": "normalized lowercase distinct topic",
+  "event_key": "normalized lowercase specific event",
+  "category": "Industrial Automation",
+  "related_to": [],
+  "selected_from_backlog": false,
+  "body_markdown": "Original English article body, 400-650 words (target 450-600)",
+  "word_count": 520,
+  "body_sha256": null,
+  "timestamp": "YYYY-MM-DDTHH:MM:SS+01:00",
   "hashtags": [
     "#Semiconductors",
     "#IndustrialAutomation",
@@ -12,10 +22,14 @@
   ],
   "sources": [
     {
-      "publisher": "Publisher",
+      "publisher": "Independent Publisher",
       "title": "Original source title",
       "published_date": "YYYY-MM-DD",
       "url": "https://example.com/source",
+      "locator": null,
+      "access_status": "open",
+      "language": "en",
+      "is_third_party": true,
       "evidence": [
         {
           "claim": "Specific supported claim",
@@ -28,10 +42,13 @@
       ]
     }
   ],
+  "share_caption": "Two to three short English paragraphs (40-80 words total)",
+  "status": "pending_review",
   "review_required": true,
   "auto_publish": false,
   "published_url": null,
-  "share_caption": "Two to three short English paragraphs (40–80 words total)",
+  "superseded_by": null,
+  "review_status_updated_at": null,
   "delivery": "inline_chat_only",
   "images_required": true,
   "images": {
@@ -41,5 +58,13 @@
     "infographic": "Original technology-industry infographic: trends, conceptual technical architecture and business opportunities",
     "delivery": "two separate actual images inline",
     "validation_required": true
+  },
+  "image_checks": {
+    "cover_passed": false,
+    "infographic_passed": false,
+    "spelling_checked": false,
+    "source_consistency_checked": false,
+    "contrast_and_mobile_readability_checked": false,
+    "conceptual_label_verified": false
   }
 }

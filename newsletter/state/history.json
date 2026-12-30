@@ -2,108 +2,177 @@
   "schema_version": 1,
   "coverage": {
     "from": "2026-12-16",
-    "through": "2026-12-29",
-    "basis": "Known conversation drafts plus two published article URLs supplied by user in response to request for missing history; completeness accepted on that basis, not independently verified on LinkedIn.",
+    "through": "2026-12-30",
+    "basis": "Known conversation drafts, recorded pending_review issues through 2026-12-30, plus two undated published article URLs supplied by the user; completeness accepted on that basis, not independently verified on LinkedIn.",
     "confirmed_complete": true
   },
   "entries": [
     {
+      "id": "2026-12-16-seco-edge-physical-ai",
       "date": "2026-12-16",
       "title": "SECO edge and physical AI revenue outlook",
       "topic_key": "seco edge physical ai revenue design wins",
+      "event_key": "seco fy2027 revenue guidance 300 million",
+      "category": "Edge & Embedded Software",
       "status": "prior_social_draft",
       "source_urls": [
         "https://www.seco.com/en-us/news/seco-fy-2027-revenue-guidance-of-300-million"
       ],
       "body_sha256": null,
-      "published_url": null
+      "published_url": null,
+      "selected_from_backlog": null,
+      "related_to": [],
+      "superseded_by": null,
+      "review_status_updated_at": null
     },
     {
+      "id": "2026-12-18-dnb-dutch-ai-semiconductor-exports",
       "date": "2026-12-18",
       "title": "Dutch AI investment and semiconductor exports",
       "topic_key": "netherlands ai growth semiconductor equipment",
+      "event_key": "dnb netherlands economy ai growth semiconductor exports 2026",
+      "category": "Policy, Trade & Strategy",
       "status": "prior_social_draft",
       "source_urls": [
         "https://www.dnb.nl/en/general-news/press-release-2026/the-economy-grows-faster-than-expected-inflation-remains-persistently-high/"
       ],
       "body_sha256": null,
-      "published_url": null
+      "published_url": null,
+      "selected_from_backlog": null,
+      "related_to": [],
+      "superseded_by": null,
+      "review_status_updated_at": null
     },
     {
+      "id": "2026-12-24-ai-data-center-cooling",
       "date": "2026-12-24",
       "title": "AI data center cooling market and embedded control",
       "topic_key": "ai data center liquid cooling samsung lg pumps fans",
+      "event_key": "ai data center liquid cooling embedded control market dec 2026",
+      "category": "Data Center Infrastructure",
       "status": "prior_social_draft",
       "source_urls": [],
       "body_sha256": null,
-      "published_url": null
+      "published_url": null,
+      "selected_from_backlog": null,
+      "related_to": [],
+      "superseded_by": null,
+      "review_status_updated_at": null
     },
     {
+      "id": "2026-12-25-renesas-atom-robotics",
       "date": "2026-12-25",
       "title": "Renesas and Atom humanoid robotics semiconductor collaboration",
       "topic_key": "renesas atom humanoid robot chips",
+      "event_key": "renesas atom humanoid robot chip collaboration dec 2026",
+      "category": "Robotics & Physical AI",
       "status": "prior_social_draft",
       "source_urls": [
         "https://www.reuters.com/technology/renesas-robotics-startup-atom-agree-develop-humanoid-robot-chips-2026-12-24/"
       ],
       "body_sha256": null,
-      "published_url": null
+      "published_url": null,
+      "selected_from_backlog": null,
+      "related_to": [],
+      "superseded_by": null,
+      "review_status_updated_at": null
     },
     {
+      "id": "2026-12-26-eu-frontier-robotics",
       "date": "2026-12-26",
       "title": "EU frontier robotics recommendations",
       "topic_key": "eu frontier robotics physical ai industrial deployment",
+      "event_key": "eu ai office frontier robotics recommendations dec 2026",
+      "category": "Robotics & Physical AI",
       "status": "prior_social_draft",
       "source_urls": [
         "https://digital-strategy.ec.europa.eu/en/news/ai-office-presents-expert-findings-frontier-robotics"
       ],
       "body_sha256": null,
-      "published_url": null
+      "published_url": null,
+      "selected_from_backlog": null,
+      "related_to": [],
+      "superseded_by": null,
+      "review_status_updated_at": null
     },
     {
+      "id": "2026-12-27-kawasaki-industrial-robots",
       "date": "2026-12-27",
       "title": "Task-specific industrial robots versus humanoids",
       "topic_key": "kawasaki industrial robots versus humanoids",
+      "event_key": "kawasaki industrial robots versus humanoids ft dec 2026",
+      "category": "Robotics & Physical AI",
       "status": "prior_social_draft",
       "source_urls": [
         "https://www.ft.com/content/b60effa4-4885-4f2b-856d-54e16a80b160"
       ],
       "body_sha256": null,
-      "published_url": null
+      "published_url": null,
+      "selected_from_backlog": null,
+      "related_to": [],
+      "superseded_by": null,
+      "review_status_updated_at": null
     },
     {
+      "id": "2026-12-27-linux-arm-ai-inference-draft",
       "date": "2026-12-27",
       "title": "Linux Arm AI inference package compatibility",
       "topic_key": "linux arm ai inference package compatibility",
-      "status": "reported_trial_draft",
+      "event_key": "linux arm ai inference package compatibility trial",
+      "category": "Edge & Embedded Software",
+      "status": "superseded",
       "source_urls": [],
       "body_sha256": null,
-      "published_url": null
+      "published_url": null,
+      "selected_from_backlog": null,
+      "related_to": [],
+      "superseded_by": "pub-linux-arm-ai-inference",
+      "review_status_updated_at": "2026-12-30",
+      "note": "Previously recorded as reported_trial_draft; superseded by user-confirmed published article pub-linux-arm-ai-inference."
     },
     {
+      "id": "pub-eu-cyber-resilience-act",
       "date": null,
       "title": "Europe's Cyber Resilience Act and industrial opportunity",
       "topic_key": "eu cyber resilience act industrial cybersecurity",
+      "event_key": "eu cyber resilience act industrial cybersecurity published",
+      "category": "Policy, Trade & Strategy",
       "status": "published_user_confirmed",
       "source_urls": [],
       "body_sha256": null,
       "published_url": "https://www.linkedin.com/pulse/europes-cyber-resilience-act-new-opportunity-industrial-zijian-ding-e5eqe/",
+      "selected_from_backlog": null,
+      "related_to": [],
+      "superseded_by": null,
+      "review_status_updated_at": null,
       "note": "Publication URL supplied by user; page contents and exact date not independently accessible."
     },
     {
+      "id": "pub-linux-arm-ai-inference",
       "date": null,
       "title": "Will your AI software install on the server you just bought?",
       "topic_key": "linux arm ai inference package compatibility",
+      "event_key": "linux arm ai inference package compatibility published",
+      "category": "Edge & Embedded Software",
       "status": "published_user_confirmed",
       "source_urls": [],
       "body_sha256": null,
       "published_url": "https://www.linkedin.com/pulse/your-ai-software-install-server-you-just-bought-zijian-ding-ijoqe/",
+      "selected_from_backlog": null,
+      "related_to": [
+        "2026-12-27-linux-arm-ai-inference-draft"
+      ],
+      "superseded_by": null,
+      "review_status_updated_at": null,
       "note": "Publication URL supplied by user; page contents and exact date not independently accessible."
     },
     {
+      "id": "2026-12-28-ai-chip-export-controls",
       "date": "2026-12-28",
       "title": "AI Chip Export Controls: Reshaping the Global Semiconductor Supply Chain",
       "topic_key": "us advanced ai chip export controls match act semiconductor equipment supply chain december 2026",
+      "event_key": "us match act ai chip export controls dec 2026",
+      "category": "Policy, Trade & Strategy",
       "source_urls": [
         "https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/",
         "https://apnews.com/article/46ae492ad0c609810f270a41f8b913cd",
@@ -113,12 +182,19 @@
       "body_sha256": "9534cd1b7c50cde258d435def763c2def4e16c5068058cb179b784240ad630af",
       "timestamp": "2026-12-28T16:15:37.875324+01:00",
       "status": "pending_review",
-      "published_url": null
+      "published_url": null,
+      "selected_from_backlog": false,
+      "related_to": [],
+      "superseded_by": null,
+      "review_status_updated_at": null
     },
     {
+      "id": "2026-12-29-chinese-industrial-robots-germany",
       "date": "2026-12-29",
       "title": "Chinese Industrial Robots Are Entering Germany: What It Means for the Semiconductor Industry",
       "topic_key": "chinese industrial robotics market entry germany estun schwaebisch gmuend local engineering semiconductor competition",
+      "event_key": "estun industrial robots germany schwaebisch gmuend dec 2026",
+      "category": "Robotics & Physical AI",
       "source_urls": [
         "https://www.lemonde.fr/en/economy/article/2026/12/29/in-baden-wurttemberg-chinese-robots-challenge-german-mechanical-engineering_6815107_19.html",
         "https://ifr.org/news/five-million-robots-now-operate-in-factories-globally/1",
@@ -126,15 +202,28 @@
         "https://www.vdma.eu/documents/d/group-34568/charts-konjunktur-vdma-jahres-pk-2026#page=8",
         "https://www.top-magazin-bodensee.de/wirtschaft/estun-robotics-schwaebisch-gmuend-fliegerhalle/"
       ],
+      "source_details": [
+        {
+          "url": "https://www.vdma.eu/documents/d/group-34568/charts-konjunktur-vdma-jahres-pk-2026",
+          "locator": "page=8"
+        }
+      ],
       "body_sha256": "1c5b319c281f2eb76a9f194df4b55a1b36c59e5c1e82b2be247487901f031ade",
       "timestamp": "2026-12-29T17:27:45.010Z",
       "status": "pending_review",
-      "published_url": null
+      "published_url": null,
+      "selected_from_backlog": false,
+      "related_to": [],
+      "superseded_by": null,
+      "review_status_updated_at": null
     },
     {
+      "id": "2026-12-30-glass-substrates-ai-packaging",
       "date": "2026-12-30",
       "title": "Beyond Silicon: Why Glass Substrates Could Become Critical to AI Chip Packaging",
       "topic_key": "glass core substrates ai advanced packaging lpkf south korea application center tgv manufacturing qualification",
+      "event_key": "glass core substrates lpkf south korea application center dec 2026",
+      "category": "Packaging & Chiplets",
       "source_urls": [
         "https://m.etnews.com/20261228000281",
         "https://www.intel.com/content/www/us/en/newsroom/news/intel-unveils-industry-leading-glass-substrates.html",
@@ -143,10 +232,20 @@
         "https://www.thelec.net/news/articleView.html?idxno=16764",
         "https://www.lpkf.com/en/news-press/press-releases-teaser/leading-asian-advanced-semiconductor-packaging-manufacturer-selects-lpkfs-glass-processing-equipment-for-production-ramp-up"
       ],
+      "source_details": [
+        {
+          "url": "https://eps.ieee.org/wp-content/uploads/2026/07/EPS_Jul2026-web.pdf",
+          "locator": "page=45"
+        }
+      ],
       "body_sha256": "315fddf26352ec03455b0a756afd4c6761a19c6835b1c7a07acefd973c743de5",
       "timestamp": "2026-12-30T07:10:26.262Z",
       "status": "pending_review",
-      "published_url": null
+      "published_url": null,
+      "selected_from_backlog": false,
+      "related_to": [],
+      "superseded_by": null,
+      "review_status_updated_at": null
     }
   ]
 }

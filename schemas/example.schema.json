@@ -1,0 +1,142 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Newsletter Internal Evidence Example",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "purpose",
+    "schema_version",
+    "id",
+    "date",
+    "title",
+    "topic_key",
+    "event_key",
+    "category",
+    "body_markdown",
+    "word_count",
+    "body_sha256",
+    "hashtags",
+    "sources",
+    "share_caption",
+    "status",
+    "review_required",
+    "auto_publish",
+    "published_url",
+    "delivery",
+    "images_required",
+    "images",
+    "image_checks"
+  ],
+  "properties": {
+    "purpose": { "type": "string" },
+    "schema_version": { "const": 1 },
+    "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$" },
+    "date": { "type": "string" },
+    "title": { "type": "string", "minLength": 1 },
+    "topic_key": { "type": "string", "pattern": "^[a-z0-9]+( [a-z0-9]+)*$" },
+    "event_key": { "type": "string", "pattern": "^[a-z0-9]+( [a-z0-9]+)*$" },
+    "category": {
+      "type": "string",
+      "enum": [
+        "AI Accelerators & Servers",
+        "Data Center Infrastructure",
+        "Robotics & Physical AI",
+        "Industrial Automation",
+        "MCU / MPU",
+        "Automotive Electronics",
+        "Power Semiconductors & Devices",
+        "Energy Storage & BMS",
+        "Sensors & Machine Vision",
+        "Packaging & Chiplets",
+        "Silicon Photonics & Interconnects",
+        "Policy, Trade & Strategy",
+        "Edge & Embedded Software",
+        "Memory"
+      ]
+    },
+    "related_to": { "type": "array", "items": { "type": "string" } },
+    "selected_from_backlog": { "type": ["boolean", "null"] },
+    "body_markdown": { "type": "string" },
+    "word_count": { "type": "integer", "minimum": 400, "maximum": 650 },
+    "body_sha256": { "type": ["string", "null"], "pattern": "^[a-f0-9]{64}$" },
+    "timestamp": { "type": ["string", "null"] },
+    "hashtags": {
+      "type": "array",
+      "minItems": 5,
+      "maxItems": 8,
+      "items": { "type": "string", "pattern": "^#[^\\s#]+$" }
+    },
+    "sources": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "publisher",
+          "title",
+          "published_date",
+          "url",
+          "evidence"
+        ],
+        "properties": {
+          "publisher": { "type": "string" },
+          "title": { "type": "string" },
+          "published_date": { "type": "string" },
+          "url": { "type": "string", "pattern": "^https?://.+" },
+          "locator": { "type": ["string", "null"] },
+          "access_status": { "type": "string", "enum": ["open", "paywalled", "snippet_only"] },
+          "language": { "type": "string" },
+          "is_third_party": { "type": "boolean" },
+          "evidence": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["claim", "value", "unit", "period", "scope", "classification"],
+              "properties": {
+                "claim": { "type": "string" },
+                "value": {},
+                "unit": {},
+                "period": {},
+                "scope": {},
+                "classification": { "type": "string", "enum": ["fact", "forecast", "judgment"] }
+              }
+            }
+          }
+        }
+      }
+    },
+    "share_caption": { "type": "string" },
+    "status": { "type": "string" },
+    "review_required": { "const": true },
+    "auto_publish": { "const": false },
+    "published_url": { "type": ["string", "null"] },
+    "superseded_by": { "type": ["string", "null"] },
+    "review_status_updated_at": { "type": ["string", "null"] },
+    "delivery": { "const": "inline_chat_only" },
+    "images_required": { "const": true },
+    "images": { "type": "object" },
+    "image_checks": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "cover_passed",
+        "infographic_passed",
+        "spelling_checked",
+        "source_consistency_checked",
+        "contrast_and_mobile_readability_checked",
+        "conceptual_label_verified"
+      ],
+      "properties": {
+        "cover_passed": { "type": "boolean" },
+        "infographic_passed": { "type": "boolean" },
+        "spelling_checked": { "type": "boolean" },
+        "source_consistency_checked": { "type": "boolean" },
+        "contrast_and_mobile_readability_checked": { "type": "boolean" },
+        "conceptual_label_verified": { "type": "boolean" }
+      }
+    }
+  }
+}
