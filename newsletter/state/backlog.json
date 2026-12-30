@@ -1,0 +1,153 @@
+{
+  "schema_version": 1,
+  "updated_date": "2026-12-30",
+  "minimum_standby": 10,
+  "note": "Pre-screened candidates have at least one original credible source opened and a distinct editorial angle. They are not publication-ready: each requires refreshed history comparison and three independent credible original sources with full claim validation before drafting.",
+  "entries": [
+    {
+      "topic_key": "custom AI inference silicon GPU alternatives",
+      "title": "Beyond GPUs: The Economics of Custom AI Inference Silicon",
+      "category": "AI accelerators",
+      "kind": "news",
+      "source_urls": [
+        "https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/",
+        "https://news.microsoft.com/source/emea/2026/10/microsoft-announces-maia-300-its-next-generation-custom-ai-chip"
+      ],
+      "angle": "Reuters reports chip buyers evaluating alternative suppliers; analyze utilization, software portability and cost per token.",
+      "checked_date": "2026-12-30",
+      "status": "standby_pre_screened"
+    },
+    {
+      "topic_key": "opc ua fx controller to device industrial ethernet interoperability",
+      "title": "OPC UA FX: From Controllers to Intelligent Field Devices",
+      "category": "Industrial automation",
+      "kind": "news",
+      "source_urls": [
+        "https://opcconnect.opcfoundation.org/2026/12/opc-ua-fx-extends-from-controllers-to-field-devices/"
+      ],
+      "angle": "First controller-to-device release candidates; standards, embedded communication, field I/O and motion systems.",
+      "checked_date": "2026-12-30",
+      "status": "standby_pre_screened"
+    },
+    {
+      "topic_key": "eu battery passport BMS lifecycle traceability",
+      "title": "The Battery Passport: What Changes for BMS and Energy Storage?",
+      "category": "Energy storage",
+      "kind": "timely",
+      "source_urls": [
+        "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/batteries_en"
+      ],
+      "angle": "Upcoming battery passport and Dec 18 updated guidance; analyze data integrity, BMS, traceability.",
+      "checked_date": "2026-12-30",
+      "status": "standby_pre_screened"
+    },
+    {
+      "topic_key": "800 vdc facility to rack power electronic architecture",
+      "title": "800V DC: Rethinking Power Delivery for AI Data Centers",
+      "category": "Power semiconductors",
+      "kind": "evergreen",
+      "source_urls": [
+        "https://www.nvidia.com/en-us/data-center/technologies/800-vdc-architecture/"
+      ],
+      "angle": "Facility-to-rack DC distribution; power conversion, protection, isolation and control.",
+      "checked_date": "2026-12-30",
+      "status": "standby_pre_screened"
+    },
+    {
+      "topic_key": "co packaged optics data center optical interconnect",
+      "title": "Co-Packaged Optics: When Data Movement Becomes the AI Bottleneck",
+      "category": "Silicon photonics",
+      "kind": "evergreen",
+      "source_urls": [
+        "https://www.broadcom.com/info/optics/cpo"
+      ],
+      "angle": "Optical interconnect energy and bandwidth; compare CPO and pluggables, lasers and monitoring.",
+      "checked_date": "2026-12-30",
+      "status": "standby_pre_screened"
+    },
+    {
+      "topic_key": "risc v automotive industrial mcu quintauris ecosystem",
+      "title": "RISC-V in Automotive MCUs: From Instruction Set to an Industrial Ecosystem",
+      "category": "MCU / MPU",
+      "kind": "evergreen",
+      "source_urls": [
+        "https://www.quintauris.com/quintauris-and-siemens-riscv/"
+      ],
+      "angle": "Quintauris/Siemens collaboration; qualification tooling, reference platforms and adoption barriers.",
+      "checked_date": "2026-12-30",
+      "status": "standby_pre_screened"
+    },
+    {
+      "topic_key": "10base t1s automotive edge networking zonal architectures",
+      "title": "Beyond CAN: Why Single-Pair Ethernet Matters for Zonal Vehicles",
+      "category": "Automotive electronics",
+      "kind": "evergreen",
+      "source_urls": [
+        "https://www.nxp.com/company/about-nxp/newsroom/NW-NXP-INDUSTRY-FIRST-10BASE-T1S-PMD"
+      ],
+      "angle": "Production-released transceivers; relevance to zonal networks, wiring and endpoints.",
+      "checked_date": "2026-12-30",
+      "status": "standby_pre_screened"
+    },
+    {
+      "topic_key": "300mm gallium nitride wafer production economics",
+      "title": "300mm GaN: The Manufacturing Economics of Energy-Efficient Power Chips",
+      "category": "Power devices",
+      "kind": "evergreen",
+      "source_urls": [
+        "https://www.infineon.com/press-release/2026/infpr202610-021"
+      ],
+      "angle": "Infineon Villach planned high-volume production; wafer scale and power-device cost/yield.",
+      "checked_date": "2026-12-30",
+      "status": "standby_pre_screened"
+    },
+    {
+      "topic_key": "automotive 4d imaging radar sensor fusion",
+      "title": "4D Imaging Radar: The Semiconductor Opportunities Behind Sensor Fusion",
+      "category": "Sensors",
+      "kind": "evergreen",
+      "source_urls": [
+        "https://www.ti.com/solution/4d-imaging-radar?subsystemid=28952&variantid=35077"
+      ],
+      "angle": "Radar reference architectures; RF, processing, power and diagnostics.",
+      "checked_date": "2026-12-30",
+      "status": "standby_pre_screened"
+    },
+    {
+      "topic_key": "event based vision industrial machine vision sensors",
+      "title": "Event-Based Vision: A Different Way to See Fast Industrial Motion",
+      "category": "Machine vision",
+      "kind": "evergreen",
+      "source_urls": [
+        "https://www.prophesee.ai/2026/10/01/prophesee-ids-interactive-event-based-vision-demo-vision-2026/"
+      ],
+      "angle": "Prophesee and IDS showcase; asynchronous sensors, edge processing and applications.",
+      "checked_date": "2026-12-30",
+      "status": "standby_pre_screened"
+    },
+    {
+      "topic_key": "ucie die to die interoperability chiplet standards",
+      "title": "UCIe: Can Open Chiplet Interfaces Change Semiconductor Business Models?",
+      "category": "Chiplets",
+      "kind": "evergreen",
+      "source_urls": [
+        "https://www.uciexpress.org/specifications"
+      ],
+      "angle": "Open die-to-die interface specification; interoperability, testing and ecosystem economics.",
+      "checked_date": "2026-12-30",
+      "status": "standby_pre_screened"
+    },
+    {
+      "topic_key": "industrial vibration sensors in sensor ai equipment condition monitoring",
+      "title": "AI Inside the Vibration Sensor: A New Model for Predictive Maintenance",
+      "category": "Industrial sensing",
+      "kind": "evergreen",
+      "source_urls": [
+        "https://newsroom.st.com/media-center/press-item.html/p4778.html"
+      ],
+      "angle": "ST intelligent vibration sensor; local feature processing and condition-monitoring economics.",
+      "checked_date": "2026-12-30",
+      "status": "standby_pre_screened"
+    }
+  ]
+}
