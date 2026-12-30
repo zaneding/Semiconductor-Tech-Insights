@@ -2,7 +2,7 @@
 
 - **Target:** Semiconductor & Tech Insights — https://www.linkedin.com/newsletters/semiconductor-tech-insights-7542895760393265152/
 - **Review & publishing mode:** `REVIEW_REQUIRED=true`; `AUTO_PUBLISH=false` (human review and manual publication only; never access LinkedIn session or auto-publish).
-- **Schedule:** Every calendar day at `08:00 Europe/Berlin` (DST-aware), managed by the existing external ChatGPT automation. No GitHub Actions scheduled job is used; GitHub Actions runs **only** static schema/state validation on `push` and `pull_request`.
+- **Schedule:** Every calendar day at `08:00 Europe/Berlin` (DST-aware), managed externally by Codex / ChatGPT automation. **No GitHub Actions workflows are used** (neither scheduled jobs nor push/PR checks).
 - **Single source of truth:** This document is the authoritative editorial and operational specification. `.agents/skills/semiconductor-newsletter/SKILL.md` orchestrates the run steps and defers all detailed thresholds here. `archive/LinkedIn_Newsletter_Codex_Instructions.md` is deprecated historical background only.
 
 ## 1. Editorial Scope and Category Taxonomy
@@ -94,4 +94,4 @@ On every daily run, read `newsletter/state/backlog.json` in full alongside `hist
 
 ## 6. Repository Validation
 
-Run `python3 scripts/validate_repo.py` locally (and automatically via `.github/workflows/validate-state.yml` on `push` and `pull_request`) to enforce JSON Schema compliance, no forbidden content fields, key normalization, duplicate/overlap checks, `coverage.through` consistency, and standby pool minimums.
+Run `python3 scripts/validate_repo.py` locally (e.g., via Codex after updating state JSON files) to enforce JSON Schema compliance, no forbidden content fields, key normalization, duplicate/overlap checks, `coverage.through` consistency, and standby pool minimums. No GitHub Actions workflow is used.

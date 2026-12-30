@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Validate Semiconductor-Tech-Insights state files, schemas, and repo guardrails.
 
-Works with Python 3 stdlib alone. If `jsonschema` is installed (as in CI),
+Works with Python 3 stdlib alone. If `jsonschema` is installed locally,
 files are also strictly validated against schemas/*.schema.json.
 """
 
@@ -9,7 +9,6 @@ from __future__ import annotations
 
 import datetime as dt
 import json
-import os
 import re
 import sys
 from pathlib import Path
@@ -77,10 +76,7 @@ DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 
 
 def emit_warning(msg: str) -> None:
-    if os.environ.get("GITHUB_ACTIONS") == "true":
-        print(f"::warning::{msg}")
-    else:
-        print(f"WARNING: {msg}")
+    print(f"WARNING: {msg}")
 
 
 def load_json(path: Path) -> dict:
