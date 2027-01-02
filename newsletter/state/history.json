@@ -3,7 +3,7 @@
   "coverage": {
     "from": "2026-12-16",
     "through": "2027-01-02",
-    "basis": "Known conversation drafts and recorded pending_review issues through 2026-12-30, plus two undated user-confirmed published article URLs; reconciled incomplete DUV and 800 VDC drafts from 2026-12-31 and 2027-01-01 as deduplication-only historical baselines. On 2027-01-02 the morning run stopped before drafting, and a new requested topic was not yet drafted at time of reconciliation. Coverage refers to known issue/draft history as of the check, not independently verified LinkedIn publications.",
+    "basis": "Known conversation drafts and recorded pending_review issues through 2027-01-02, plus two undated user-confirmed published article URLs; reconciled incomplete DUV and 800 VDC drafts from 2026-12-31 and 2027-01-01 as deduplication-only historical baselines. Coverage refers to known issue/draft history, not independently verified LinkedIn publications.",
     "confirmed_complete": true
   },
   "entries": [
@@ -293,6 +293,56 @@
       "superseded_by": null,
       "review_status_updated_at": null,
       "note": "Historical deduplication baseline only. Draft delivered under a different title from standby entry; full image checks and original run validation incomplete. Publication unconfirmed, canonical body hash not computed."
+    },
+    {
+      "id": "2027-01-02-custom-ai-inference-silicon",
+      "date": "2027-01-02",
+      "title": "The AI Inference Chip Race: Why Specialized Silicon Is Challenging GPUs",
+      "topic_key": "custom ai inference silicon gpu alternatives",
+      "event_key": "reuters ai chip buyers explore gpu alternatives dec 2026",
+      "category": "AI Accelerators & Servers",
+      "source_urls": [
+        "https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/",
+        "https://docs.cloud.google.com/tpu/docs/tpu7x",
+        "https://aws.amazon.com/ai/machine-learning/inferentia/",
+        "https://blogs.microsoft.com/blog/2026/10/12/microsoft-to-expand-azure-maia-system-to-multi-gigawatt-deployments/",
+        "https://mlcommons.org/2026/09/mlperf-inference-v6-1-results/"
+      ],
+      "source_details": [
+        {
+          "url": "https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/",
+          "access_status": "open",
+          "language": "en"
+        },
+        {
+          "url": "https://docs.cloud.google.com/tpu/docs/tpu7x",
+          "access_status": "open",
+          "language": "en"
+        },
+        {
+          "url": "https://aws.amazon.com/ai/machine-learning/inferentia/",
+          "access_status": "open",
+          "language": "en"
+        },
+        {
+          "url": "https://blogs.microsoft.com/blog/2026/10/12/microsoft-to-expand-azure-maia-system-to-multi-gigawatt-deployments/",
+          "access_status": "open",
+          "language": "en"
+        },
+        {
+          "url": "https://mlcommons.org/2026/09/mlperf-inference-v6-1-results/",
+          "access_status": "open",
+          "language": "en"
+        }
+      ],
+      "body_sha256": "c7c22dbaddd03a88c129b3b227ea44e35753102cc0f74470efeaacab308f6498",
+      "timestamp": "2027-01-02T11:43:24.242Z",
+      "status": "pending_review",
+      "published_url": null,
+      "selected_from_backlog": true,
+      "related_to": [],
+      "superseded_by": null,
+      "review_status_updated_at": null
     }
   ]
 }
