@@ -2,8 +2,8 @@
   "schema_version": 1,
   "coverage": {
     "from": "2026-12-16",
-    "through": "2026-12-30",
-    "basis": "Known conversation drafts, recorded pending_review issues through 2026-12-30, plus two undated published article URLs supplied by the user; completeness accepted on that basis, not independently verified on LinkedIn.",
+    "through": "2027-01-02",
+    "basis": "Known conversation drafts and recorded pending_review issues through 2026-12-30, plus two undated user-confirmed published article URLs; reconciled incomplete DUV and 800 VDC drafts from 2026-12-31 and 2027-01-01 as deduplication-only historical baselines. On 2027-01-02 the morning run stopped before drafting, and a new requested topic was not yet drafted at time of reconciliation. Coverage refers to known issue/draft history as of the check, not independently verified LinkedIn publications.",
     "confirmed_complete": true
   },
   "entries": [
@@ -246,6 +246,53 @@
       "related_to": [],
       "superseded_by": null,
       "review_status_updated_at": null
+    },
+    {
+      "id": "2026-12-31-asml-sk-hynix-duv",
+      "date": "2026-12-31",
+      "title": "Beyond EUV: Why DUV Lithography Still Matters in the AI Semiconductor Era",
+      "topic_key": "duv lithography memory semiconductor manufacturing",
+      "event_key": "sk hynix asml lithography equipment acquisition 2026 12 30",
+      "category": "Memory",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2120882/000119312526513909/d525747d6k.htm",
+        "https://www.reuters.com/world/asia-pacific/south-koreas-sk-hynix-acquire-duv-scanners-asml-69-billion-2026-12-30/",
+        "https://biz.chosun.com/en/en-it/2026/12/30/HNPSE6I4BRB5RMQ5O3QGJGBTTI/",
+        "https://www.asml.com/en/products/duv-lithography-systems"
+      ],
+      "body_sha256": null,
+      "timestamp": "2026-12-31T07:35:09.653Z",
+      "status": "reported_trial_draft",
+      "published_url": null,
+      "selected_from_backlog": false,
+      "related_to": [],
+      "superseded_by": null,
+      "review_status_updated_at": null,
+      "note": "Historical deduplication baseline only. Draft delivered, second image did not pass review; publication unconfirmed, canonical body hash not computed. SEC filing added as transaction source."
+    },
+    {
+      "id": "2027-01-01-ai-data-center-800v-dc",
+      "date": "2027-01-01",
+      "title": "Beyond GPUs: Why 800V DC Could Reshape the AI Data Center Supply Chain",
+      "topic_key": "800 vdc facility to rack power electronic architecture",
+      "event_key": "ai data center 800 vdc power delivery architecture trend",
+      "category": "Power Semiconductors & Devices",
+      "source_urls": [
+        "https://blogs.nvidia.com/blog/800-vdc-power-architecture-ai-factory/",
+        "https://www.infineon.com/press-release/2026/infpr202610-012",
+        "https://www.ti.com/en-us/about-ti/newsroom/news-releases/2026/2026-03-16-ti-unveils-complete-800-vdc-power-architecture-for-future-generation-ai-data-centers-with-nvidia",
+        "https://www.opencompute.org/news/powering-the-next-era-of-ai-how-google-microsoft-and-nvidia-are-standardizing-and-accelerating-the-industry-transition-to-lvdc/",
+        "https://newsletter.semianalysis.com/p/inside-the-800vdc-revolution-part"
+      ],
+      "body_sha256": null,
+      "timestamp": "2027-01-01T12:46:58.652Z",
+      "status": "reported_trial_draft",
+      "published_url": null,
+      "selected_from_backlog": true,
+      "related_to": [],
+      "superseded_by": null,
+      "review_status_updated_at": null,
+      "note": "Historical deduplication baseline only. Draft delivered under a different title from standby entry; full image checks and original run validation incomplete. Publication unconfirmed, canonical body hash not computed."
     }
   ]
 }
