@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_date": "2026-12-30",
+  "updated_date": "2027-01-02",
   "minimum_standby": 10,
   "target_standby": 12,
   "target_fresh_candidates": 4,
@@ -48,22 +48,6 @@
         "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/batteries_en"
       ],
       "angle": "Upcoming battery passport and guidance update referenced on the EC overview (verify exact publication year and add direct guidance URL before drafting); analyze data integrity, BMS and traceability.",
-      "added_date": "2026-12-30",
-      "checked_date": "2026-12-30",
-      "expires_after": null,
-      "verification_failures": 0,
-      "last_failure_reason": null,
-      "status": "standby_pre_screened"
-    },
-    {
-      "topic_key": "800 vdc facility to rack power electronic architecture",
-      "title": "800V DC: Rethinking Power Delivery for AI Data Centers",
-      "category": "Power Semiconductors & Devices",
-      "kind": "evergreen",
-      "source_urls": [
-        "https://www.nvidia.com/en-us/data-center/technologies/800-vdc-architecture/"
-      ],
-      "angle": "Facility-to-rack DC distribution; power conversion, protection, isolation and control.",
       "added_date": "2026-12-30",
       "checked_date": "2026-12-30",
       "expires_after": null,
@@ -195,6 +179,23 @@
       "added_date": "2026-12-30",
       "checked_date": "2026-12-30",
       "expires_after": null,
+      "verification_failures": 0,
+      "last_failure_reason": null,
+      "status": "standby_pre_screened"
+    },
+    {
+      "topic_key": "ces 2027 software defined vehicle platform validation interoperability",
+      "title": "CES 2027: Who Owns the Software-Defined Vehicle Platform?",
+      "category": "Automotive Electronics",
+      "kind": "timely",
+      "source_urls": [
+        "https://www.vector.com/en/company/press/press-releases/vector-at-ces-2027-open-ecosystem-approach-in-action/",
+        "https://www.etas.com/en/about-etas/events/ces/"
+      ],
+      "angle": "Ahead of CES 2027 (January 6–9), compare pre-integrated automotive computing stacks, open software foundations, hardware and validation ownership; distinguish demonstrations and claimed design wins from series production.",
+      "added_date": "2027-01-02",
+      "checked_date": "2027-01-02",
+      "expires_after": "2027-01-13",
       "verification_failures": 0,
       "last_failure_reason": null,
       "status": "standby_pre_screened"
